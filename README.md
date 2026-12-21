@@ -19,10 +19,10 @@ New students often got lost on campus and arrived late for classes and appointme
 | ![Campus map](screenshots/map.png) | ![Building search](screenshots/search.png) |
 
 ## Built with
-HTML and CSS
+HTML, CSS and Javascripts 
 
 ## Run it locally
-1. `git clone https://github.com/Shozi079/Unipath-Finder.git`
+1. `https://unipath-tcrl.netlify.app/`
 2. Open `index.html` in your browser.
 
 ## Future improvements
